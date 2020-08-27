@@ -1,6 +1,20 @@
 Welcome to the elk wiki!
 
 
+[elasticsearch.yml]
+node.name: master1
+
+discovery.seed_hosts: ["127.0.0.1", "[::1]"]
+#
+# Bootstrap the cluster using an initial set of master-eligible nodes:
+#
+cluster.initial_master_nodes: ["서버ip"]
+
+
+출처: https://kugancity.tistory.com/entry/elasticsearch-632-설치하기 [you've got to find what you love.]
+
+
+
 ■ logstash
 
 1. 설치 : 압축해제 인터넷 참조
