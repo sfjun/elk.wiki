@@ -30,3 +30,12 @@ cluster.initial_master_nodes: ["서버ip"]
    명령: bin/logstash -r -f xxx.conf  
 
 4. 확인
+
+■ x-pack 설치여부 확인
+ $ curl -XGET localhost:9200/_xpack?pretty
+
+  "build" : {
+    "hash" : "de777fa",
+    "date" : "2019-07-24T18:32:00.029751Z"
+  },
+  "license" : {
