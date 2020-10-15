@@ -5,7 +5,7 @@ MATCH (n) DETACH DELETE n
 
 CREATE (sally:Person {name: 'Sally', age: 32 })
 CREATE (john:Person {name: 'John', age: 27 })
-CREATE (gdb:Book {title: 'Graph Databases', authors: ['Ian Robin', '정순환'] })
+CREATE (gdb:Book {title: 'Graph Databases', authors: ['Ian Robin', 'xxxx'] })
 
 - 관계생성
 
