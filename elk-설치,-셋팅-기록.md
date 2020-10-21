@@ -38,4 +38,7 @@ cluster.initial_master_nodes: ["서버ip"]
     "hash" : "de777fa",
     "date" : "2019-07-24T18:32:00.029751Z"
   },
-  "license" : {
+  "license" : {...
+
+
+■ filebeat multiline 처리: https://heodolf.tistory.com/23?category=897875
