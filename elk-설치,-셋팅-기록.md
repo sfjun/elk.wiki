@@ -46,3 +46,6 @@ Welcome to the elk wiki!
  2. 설정 : filebeat.yml(log, path, ip ...) 
  3. 실행  bin/filebeat -c filebeat.yml -d publish &(background 실행) 
  - filebeat multiline 처리: https://heodolf.tistory.com/23?category=897875
+
+키바나 사용 예제 모음
+https://www.tutorialspoint.com/kibana/kibana_quick_guide.htm
