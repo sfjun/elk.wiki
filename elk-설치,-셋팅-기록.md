@@ -49,3 +49,8 @@ Welcome to the elk wiki!
 
 키바나 사용 예제 모음
 https://www.tutorialspoint.com/kibana/kibana_quick_guide.htm
+
+엘라스틱 keystore 인증
+http://kangmyounghun.blogspot.com/2019/10/keystore.html
+
+https://blog.pythian.com/how-to-secure-your-elastic-stack-plus-kibana-logstash-and-beats/
