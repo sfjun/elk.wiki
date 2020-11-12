@@ -53,4 +53,5 @@ https://www.tutorialspoint.com/kibana/kibana_quick_guide.htm
 엘라스틱 keystore 인증
 http://kangmyounghun.blogspot.com/2019/10/keystore.html
 
+Elastic Stack (Kibana, Logstash 및 Beats 포함)을 보호하는 방법
 https://blog.pythian.com/how-to-secure-your-elastic-stack-plus-kibana-logstash-and-beats/
