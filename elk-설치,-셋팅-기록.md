@@ -55,3 +55,7 @@ http://kangmyounghun.blogspot.com/2019/10/keystore.html
 
 Elastic Stack (Kibana, Logstash 및 Beats 포함)을 보호하는 방법
 https://blog.pythian.com/how-to-secure-your-elastic-stack-plus-kibana-logstash-and-beats/
+
+
+Elasticsearch, Kibana, Beats, Logstash의 보안을 유지하기 위한 SSL, TLS, HTTPS 구성
+https://www.elastic.co/kr/blog/configuring-ssl-tls-and-https-to-secure-elasticsearch-kibana-beats-and-logstash
